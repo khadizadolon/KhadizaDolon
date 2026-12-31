@@ -1,0 +1,41 @@
+name: Profile
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: khadizadolon
+          outputs: dist/snake.svg?color_snake=#2dd4bf&color_dots=#1e293b,#134e4a,#0f766e,#14b8a6,#5eead4
+      - name: Make cards
+        run: |
+          sudo chown -R $USER dist
+          python3 - <<'EOF'
+          import html
+          def card(name, w, h, color, title, sub=''):
+              y = h/2 - 4 if sub else h/2 + 8
+              s = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><rect x="2" y="2" width="{w-4}" height="{h-4}" rx="24" fill="{color}" stroke="#5EEAD4" stroke-width="2"/><g fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle"><text x="{w/2}" y="{y}" font-size="23">{html.escape(title)}</text>'''
+              if sub:
+                  s += f'<text x="{w/2}" y="{h/2+28}" font-size="16" font-style="italic">{html.escape(sub)}</text>'
+              open(f'dist/{name}.svg', 'w').write(s + '</g></svg>')
+          for n, c, t in [('html','#0F766E','HTML · Structure'),('css','#0E7490','CSS · Styling'),('tailwind','#0369A1','Tailwind · Utility CSS'),('daisyui','#115E59','DaisyUI · Components'),('git','#155E75','Git & GitHub · Version Control'),('vscode','#0F172A','VS Code · Editor')]:
+              card(n, 440, 60, c, t)
+          for n, c, t, d in [('g3','#0F766E','G3 Architects','Architecture brand website'),('biker','#0E7490','Biker Zone','DaisyUI landing page'),('tea','#115E59','Tea House','Tailwind landing page'),('site','#155E75','Portfolio','My personal website')]:
+              card(n, 400, 120, c, t, d)
+          for n, c, t in [('front','#0F766E','Front-End'),('cse','#0E7490','CSE · BUBT'),('learn','#0369A1','Always Learning'),('email','#0F766E','Email Me'),('portfolio','#0369A1','Portfolio'),('projects','#155E75','Projects')]:
+              card(n, 260, 80, c, t)
+          EOF
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
