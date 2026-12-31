@@ -35,7 +35,7 @@
 
 <h2>🤝 Let's Connect</h2>
 
-<a href="mailto:your-email@example.com"><img width="32%" alt="Email" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/email.svg"></a>
+<a href="mailto:dolon0436@gmail.com"><img width="32%" alt="Email" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/email.svg"></a>
 <a href="https://khadizadolon.github.io/Web-Dev-Portfolio/"><img width="32%" alt="Portfolio" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/portfolio.svg"></a>
 <a href="https://github.com/khadizadolon?tab=repositories"><img width="32%" alt="Projects" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/projects.svg"></a>
 
