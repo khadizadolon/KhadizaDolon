@@ -24,10 +24,13 @@
 
 <h2>🚀 Featured Projects</h2>
 
-<a href="https://github.com/khadizadolon/G3-Architects"><img width="40%" alt="G3 Architects" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/g3.svg"></a>
-<a href="https://github.com/khadizadolon/Biker-Zone-with-DaisyUI"><img width="40%" alt="Biker Zone" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/biker.svg"></a>
-<a href="https://github.com/khadizadolon/tea-house-with-tailwind"><img width="40%" alt="Tea House" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/tea.svg"></a>
-<a href="https://khadizadolon.github.io/Web-Dev-Portfolio/"><img width="40%" alt="Portfolio" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/site.svg"></a>
+<a href="https://github.com/khadizadolon/G3-Architects"><img width="42%" alt="G3 Architects" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/g3.svg"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/khadizadolon/Biker-Zone-with-DaisyUI"><img width="42%" alt="Biker Zone" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/biker.svg"></a>
+<br><br>
+<a href="https://github.com/khadizadolon/tea-house-with-tailwind"><img width="42%" alt="Tea House" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/tea.svg"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://khadizadolon.github.io/Web-Dev-Portfolio/"><img width="42%" alt="Portfolio" src="https://raw.githubusercontent.com/khadizadolon/khadizadolon/output/site.svg"></a>
 
 <h2>🐍 Contribution Snake</h2>
 
